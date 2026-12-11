@@ -10,5 +10,5 @@ Passionate about Research and technology.
 
 ## Resume
 
-[View my Resume](https://drive.google.com/file/d/1FXh6epn0Ai5LpHKIGSqEUaKYM0ySFeiB/view?usp=drive_link)
+[View my Resume](https://drive.google.com/file/d/1anZaD9l0p60_RJdsQ6N8Sug-F6d82QjA/view?usp=drive_link)
 
